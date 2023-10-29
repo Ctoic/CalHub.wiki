@@ -1,9 +1,9 @@
 <!-- Custom Footer -->
 ---
 
-**Scientific Calculator** is an open-source project created by [Your Name](https://github.com/your-username).
+**Scientific Calculator** is an open-source project created by [Your Name](https://github.com/ctoic).
 
-[GitHub Repository](https://github.com/your-username/scientific-calculator)
+[GitHub Repository](https://github.com/Ctoic/Calculator-using-HTML-CSS-JS)
 
 ![License](https://img.shields.io/badge/License-MIT-green)
 
