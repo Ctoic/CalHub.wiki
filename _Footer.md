@@ -1,7 +1,7 @@
 <!-- Custom Footer -->
 ---
 <div align="center">
-**Scientific Calculator** is an open-source project created by 
+** Scientific Calculator ** is an open-source project created by 
 
 [Najam](https://github.com/ctoic)
 
@@ -9,5 +9,5 @@
 
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-© 2023 Your Organization
+© 2023 ctoic
 </div>
