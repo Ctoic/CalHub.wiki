@@ -2,9 +2,9 @@
 ---
 <div align="center">
 
-**Scientific Calculator**  is an open-source project created by 
+**CalHub**  is an open-source project created by 
 
-[Najam](https://github.com/ctoic)
+[Najam](https://github.com/ctoic) and Amazing Hactoberfest Participents. 
 
 [GitHub Repository](https://github.com/Ctoic/Calculator-using-HTML-CSS-JS)
 
