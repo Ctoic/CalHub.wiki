@@ -1,4 +1,4 @@
-# Scientific Calculator Documentation
+# CalHub Documentation
 
 Welcome to the documentation for the Scientific Calculator project! This calculator is built using HTML, CSS, and JavaScript to perform a variety of mathematical operations. Below, you'll find information on how to use the calculator and details about its features.
 
