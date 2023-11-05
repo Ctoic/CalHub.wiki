@@ -1,6 +1,7 @@
 <!-- Custom Footer -->
 ---
 <div align="center">
+
 **Scientific Calculator**  is an open-source project created by 
 
 [Najam](https://github.com/ctoic)
